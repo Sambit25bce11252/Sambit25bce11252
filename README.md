@@ -1,8 +1,7 @@
 <div align="center">
 
-# `SIGNAL RUN // SAMBIT KUMAR GARANAYAK`
+# Sambit Kumar Garanayak
 
-<!-- Animated Typing Header -->
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=950&color=00F0FF&center=true&vCenter=true&width=600&lines=B.Tech+CSE+Core+%40+VIT+Bhopal;Cybersecurity%2C+AI+%26+Heuristic+Tools;Frontend+%26+Full-Stack+Builder+%40+Eureka;Shipping+Practical+Systems+in+Code" alt="Animated Typing Header" />
 </a>
@@ -13,18 +12,15 @@
 <img src="https://img.shields.io/badge/BASE-VIT_Bhopal_CSE-0D1117?style=for-the-badge&labelColor=7C3AED&color=161B22" />
 <img src="https://img.shields.io/badge/STATUS-Active_Builder-0D1117?style=for-the-badge&labelColor=10B981&color=161B22" />
 
-<br/><br/>
-
-<!-- Dynamic Quote / Dev Signal Banner -->
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily Dev Quote" />
+<!-- QUOTE_START -->
+> *"Ship small improvements every day—consistency compounds faster than hype."*
+<!-- QUOTE_END -->
 
 </div>
 
 ---
 
 ### 📡 Pilot Telemetry & Focus
-
-> *"Crafting heuristic search engines, security prototypes, and clean web interfaces while building strong fundamentals in core computer science."*
 
 - 🛡️ **Security & Applied AI:** Building zero-day phishing detection pipelines, URL/DOM heuristics, and API-backed analysis tools.
 - 🧠 **Algorithms & Core CS:** Exploring graph traversal, search strategies, and foundational systems concepts.
@@ -72,12 +68,10 @@
 
 <div align="center">
 
-<!-- Contribution Activity Graph -->
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sambit25bce11252&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
 
-<br/><br/>
+<br/>
 
-<!-- Commit Streak -->
 <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=Sambit25bce11252&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
