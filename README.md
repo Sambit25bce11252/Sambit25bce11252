@@ -67,6 +67,10 @@
 ### 📈 Activity Chart & Streak Telemetry
 
 <div align="center">
+  <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Skyline" width="100%" />
+</div>
+
+<div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sambit25bce11252&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
 
