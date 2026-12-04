@@ -21,10 +21,30 @@ jobs:
 
           quotes = [
               "Ship small improvements every day—consistency compounds faster than hype.",
+              "Half of software engineering is debugging code you wrote two weeks ago with confidence.",
+              "Late-night compiles, cold coffee, and one missing semicolon—still worth it when it finally runs.",
+              "Every error log is just the system telling you where to look next.",
+              "Progress rarely looks loud; most days it is just showing up and pushing one clean commit.",
               "Good heuristics beat blind guessing; clean code beats clever confusion.",
+              "You do not need everything figured out on day one—just build the next working piece.",
+              "Real growth happens in the quiet hours between stuck and solved.",
+              "A broken build at 1 AM teaches more than ten tutorials ever will.",
+              "Keep your stack simple, your commits honest, and your curiosity stubborn.",
+              "Some days you ship features; other days you survive bugs—both count.",
+              "Strong fundamentals turn intimidating problems into small, solvable steps.",
+              "Your future self will thank you for writing readable code and leaving good notes today.",
+              "Not every day is a breakthrough, and that is okay—momentum lives in the ordinary days.",
+              "From blank terminal to working prototype: trust the process one function at a time.",
+              "Patience is reading the stack trace twice before rewriting the whole file.",
+              "Small rooms, big ideas, and a laptop fan working overtime.",
+              "Discipline is opening the editor even when motivation takes the day off.",
               "Every bug you debug carefully sharpens how you design the next system.",
               "Build practical tools you actually want to use, then refine the edges.",
-              "Strong fundamentals turn unfamiliar problems into structured steps."
+              "Struggle is not a sign you are failing—it is proof you are learning something new.",
+              "Clean architecture starts with understanding the problem before touching the keyboard.",
+              "One passing test at a time is still forward motion.",
+              "Stay calm when things break; every stable system started out fragile.",
+              "Consistency over intensity—show up tomorrow and make it slightly better."
           ]
 
           day_index = datetime.datetime.now(datetime.timezone.utc).timetuple().tm_yday
