@@ -67,17 +67,15 @@
 ### 📈 Activity Chart & Streak Telemetry
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Skyline" width="100%" />
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sambit25bce11252&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
-
-<br/>
 
 <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=Sambit25bce11252&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
+</div>
+
+<div align="center">
+  
+  <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Skyline" width="100%" />
+  
 </div>
 
 ---
