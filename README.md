@@ -20,27 +20,27 @@
 
 ---
 
-### 📡 Pilot Telemetry & Focus
+### 📡 Focus & Capabilities
 
-- 🛡️ **Security & Applied AI:** Building zero-day phishing detection pipelines, URL/DOM heuristics, and API-backed analysis tools.
-- 🧠 **Algorithms & Core CS:** Exploring graph traversal, search strategies, and foundational systems concepts.
-- 🌐 **Web & Full-Stack Engineering:** Developing responsive frontends and backend services across React, Node.js, Express, MongoDB, Flask, and FastAPI.
-- 🚀 **Hackathons & Rapid Prototyping:** Turning problem statements into working prototypes, datasets, and clear technical decks.
+- 🛡️ **Security & Applied AI:** Building zero-day phishing detection engines with FastAPI, SSL/DOM heuristics, and threat datasets.
+- 🌐 **Web & Full-Stack Engineering:** Crafting responsive UIs and backend APIs across React, Tailwind CSS, Leaflet, Node.js, Express, MongoDB, and Flask.
+- 🧠 **Algorithms & Core CS:** Implementing graph and pathfinding algorithms (BFS, DFS, A*) and strengthening core computer science foundations.
+- 🚀 **Hackathons & Rapid Prototyping:** Turning real-world problem statements into working prototypes, datasets, and clear pitches.
 
 ---
 
-### 🛠️ Arsenal & Stack
+### 🛠️ Tech Stack
 
 <div align="center">
 
-#### Core Languages & Runtime
+#### Languages
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](#)
 [![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)](#)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](#)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](#)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](#)
 
-#### Frameworks, Databases & Tooling
+#### Frameworks, Databases & Tools
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](#)
 [![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)](#)
 [![Express.js](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)](#)
@@ -54,17 +54,18 @@
 
 ---
 
-### 📂 Featured Missions
+### 📂 Featured Projects
 
-| Mission / Project | Stack & Domain | Summary | Link |
+| Project | Stack & Domain | Summary | Link |
 | :--- | :--- | :--- | :---: |
-| **Project Abhedya** | `FastAPI` `ML/Heuristics` `Security` | Zero-day phishing detection engine combining SSL/DOM inspection, threat datasets, and intelligent analysis. | [GitHub ↗](https://github.com/Sambit25bce11252) |
-| **AI Maze Solver** | `Algorithms` `BFS / DFS / A*` | Pathfinding and search visualizer/benchmark comparing traversal strategies and heuristic efficiency. | [Repo ↗](https://github.com/Sambit25bce11252/VITyarthi-Project-CSA2001) |
-| **Eureka Club Web** | `Frontend` `UI / Routing` | Responsive interface work, navigation flow, and dark/light theme polish for student tech/community pages. | [GitHub ↗](https://github.com/Sambit25bce11252) |
+| **Project Abhedya** | `FastAPI` `Heuristics` `Security` | Zero-day phishing detection engine using SSL/DOM signals and curated threat matrices. | [GitHub ↗](https://github.com/Sambit25bce11252) |
+| **C.R.O.P.S 2.0** | `React` `Leaflet` `Sustainability` | Agricultural supply-chain and mandi-routing platform built for sustainability hackathon challenges. | [GitHub ↗](https://github.com/Sambit25bce11252) |
+| **Lumi AI** | `Chrome MV3` `Gemini API` `JS` | Sidepanel browser extension for real-time webpage analysis and summarization. | [GitHub ↗](https://github.com/Sambit25bce11252) |
+| **AI Maze Solver** | `Python / C++` `BFS / DFS / A*` | Pathfinding benchmark comparing traversal algorithms and heuristic search efficiency. | [Repo ↗](https://github.com/Sambit25bce11252/VITyarthi-Project-CSA2001) |
 
 ---
 
-### 📈 Activity Chart & Streak Telemetry
+### 📈 Commit Streak
 
 <div align="center">
 
@@ -72,22 +73,9 @@
 
 </div>
 
-<div align="center">
-  
-  <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Skyline" width="100%" />
-  
-</div>
-
 ---
 
-### 💡 Daily Tech Quote
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radium" alt="Daily Quote" />
-</div>
-
----
-
-### 📬 Comms & Links
+### 📬 Connect
 
 <div align="center">
 
