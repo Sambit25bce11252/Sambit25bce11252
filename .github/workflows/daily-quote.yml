@@ -11,14 +11,12 @@ permissions:
 jobs:
   update-quote:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
       - name: Update quote in README.md
         run: |
-          python3 -c '
+          python3 - << 'EOF'
           import datetime, pathlib
 
           quotes = [
@@ -51,46 +49,24 @@ jobs:
 
           day_index = datetime.datetime.now(datetime.timezone.utc).timetuple().tm_yday
           quote = quotes[day_index % len(quotes)]
-          replacement = f"<!-- QUOTE_START -->\n> *\"{quote}\"*\n<!-- QUOTE_END -->"
+          replacement = f'<!-- QUOTE_START -->\n> *"{quote}"*\n<!-- QUOTE_END -->'
 
           p = pathlib.Path("README.md")
           text = p.read_text(encoding="utf-8")
           start, end = "<!-- QUOTE_START -->", "<!-- QUOTE_END -->"
+
           if start not in text or end not in text:
               raise SystemExit("Markers not found in README.md")
 
           updated = text.split(start)[0] + replacement + text.split(end)[1]
           p.write_text(updated, encoding="utf-8")
-          '
-
-      - name: Generate 3D Contribution Skyline
-        uses: yoshi389111/github-profile-3d-contrib@0.8.0
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: Sambit25bce11252
-          SETTING_JSON: >
-            {
-              "type": "standard",
-              "fileName": "profile-night-green.svg",
-              "backgroundColor": "#0d1117",
-              "foregroundColor": "#e6edf3",
-              "strongColor": "#39d353",
-              "weakColor": "#6e7681",
-              "radarColor": "#39d353",
-              "growingAnimation": true,
-              "contribColors": [
-                "#161b22",
-                "#0e4429",
-                "#006d32",
-                "#26a641",
-                "#39d353"
-              ]
-            }
+          EOF
 
       - name: Commit and push
         run: |
           git config user.name "Sambit Kumar Garanayak"
           git config user.email "${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com"
-          git add -A
-          git diff --staged --quiet || git commit -m "chore(readme): update daily dev quote and 3d skyline"
+          git add README.md
+          git diff --staged --quiet || git commit -m "chore(readme): update daily dev quote"
+          git pull --rebase
           git push
