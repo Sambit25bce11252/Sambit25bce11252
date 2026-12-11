@@ -13,7 +13,7 @@
 <img src="https://img.shields.io/badge/STATUS-Active_Builder-0D1117?style=for-the-badge&labelColor=10B981&color=161B22" />
 
 <!-- QUOTE_START -->
-> *"Build practical tools you actually want to use, then refine the edges."*
+> *"Struggle is not a sign you are failing—it is proof you are learning something new."*
 <!-- QUOTE_END -->
 
 </div>
