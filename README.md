@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=950&color=00F0FF&center=true&vCenter=true&width=600&lines=B.Tech+CSE+Core+%40+VIT+Bhopal;Cybersecurity%2C+AI+%26+Heuristic+Tools;Frontend+%26+Full-Stack+Builder+%40+Eureka;Shipping+Practical+Systems+in+Code" alt="Animated Typing Header" />
 </a>
 
-<br/> 
+</br>
 
 <img src="https://img.shields.io/badge/PILOT-Sambit_Kumar_Garanayak-0D1117?style=for-the-badge&labelColor=00F0FF&color=161B22" />
 <img src="https://img.shields.io/badge/BASE-VIT_Bhopal_CSE-0D1117?style=for-the-badge&labelColor=7C3AED&color=161B22" />
