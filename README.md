@@ -13,7 +13,7 @@
 <img src="https://img.shields.io/badge/STATUS-Active_Builder-0D1117?style=for-the-badge&labelColor=10B981&color=161B22" />
 
 <!-- QUOTE_START -->
-> *"One passing test at a time is still forward motion."*
+> *"Stay calm when things break; every stable system started out fragile."*
 <!-- QUOTE_END -->
 
 </div>
