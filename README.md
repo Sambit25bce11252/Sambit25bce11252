@@ -13,7 +13,7 @@
 <img src="https://img.shields.io/badge/STATUS-Active_Builder-0D1117?style=for-the-badge&labelColor=10B981&color=161B22" />
 
 <!-- QUOTE_START -->
-> *"Stay calm when things break; every stable system started out fragile."*
+> *"Consistency over intensity—show up tomorrow and make it slightly better."*
 <!-- QUOTE_END -->
 
 </div>
