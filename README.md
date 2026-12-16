@@ -13,7 +13,7 @@
 <img src="https://img.shields.io/badge/STATUS-Active_Builder-0D1117?style=for-the-badge&labelColor=10B981&color=161B22" />
 
 <!-- QUOTE_START -->
-> *"Consistency over intensity—show up tomorrow and make it slightly better."*
+> *"Ship small improvements every day—consistency compounds faster than hype."*
 <!-- QUOTE_END -->
 
 </div>
