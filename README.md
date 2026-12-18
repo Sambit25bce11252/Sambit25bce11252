@@ -13,7 +13,7 @@
 <img src="https://img.shields.io/badge/STATUS-Active_Builder-0D1117?style=for-the-badge&labelColor=10B981&color=161B22" />
 
 <!-- QUOTE_START -->
-> *"Half of software engineering is debugging code you wrote two weeks ago with confidence."*
+> *"Late-night compiles, cold coffee, and one missing semicolon—still worth it when it finally runs."*
 <!-- QUOTE_END -->
 
 </div>
