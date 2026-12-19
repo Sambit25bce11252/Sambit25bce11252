@@ -1,6 +1,6 @@
 <div align="center">
 
-# Sambit Kumar Garanayak
+# Sambit Kumar Garanayak 
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=950&color=00F0FF&center=true&vCenter=true&width=600&lines=B.Tech+CSE+Core+%40+VIT+Bhopal;Cybersecurity%2C+AI+%26+Heuristic+Tools;Frontend+%26+Full-Stack+Builder+%40+Eureka;Shipping+Practical+Systems+in+Code" alt="Animated Typing Header" />
