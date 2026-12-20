@@ -13,7 +13,7 @@
 <img src="https://img.shields.io/badge/STATUS-Active_Builder-0D1117?style=for-the-badge&labelColor=10B981&color=161B22" />
 
 <!-- QUOTE_START -->
-> *"Every error log is just the system telling you where to look next."*
+> *"Progress rarely looks loud; most days it is just showing up and pushing one clean commit."*
 <!-- QUOTE_END -->
 
 </div>
