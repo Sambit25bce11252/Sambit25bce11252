@@ -13,7 +13,7 @@
 <img src="https://img.shields.io/badge/STATUS-Active_Builder-0D1117?style=for-the-badge&labelColor=10B981&color=161B22" />
 
 <!-- QUOTE_START -->
-> *"You do not need everything figured out on day one—just build the next working piece."*
+> *"Real growth happens in the quiet hours between stuck and solved."*
 <!-- QUOTE_END -->
 
 </div>
