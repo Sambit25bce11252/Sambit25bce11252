@@ -13,7 +13,7 @@
 <img src="https://img.shields.io/badge/STATUS-Active_Builder-0D1117?style=for-the-badge&labelColor=10B981&color=161B22" />
 
 <!-- QUOTE_START -->
-> *"A broken build at 1 AM teaches more than ten tutorials ever will."*
+> *"Keep your stack simple, your commits honest, and your curiosity stubborn."*
 <!-- QUOTE_END -->
 
 </div>
