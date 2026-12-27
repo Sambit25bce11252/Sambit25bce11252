@@ -13,7 +13,7 @@
 <img src="https://img.shields.io/badge/STATUS-Active_Builder-0D1117?style=for-the-badge&labelColor=10B981&color=161B22" />
 
 <!-- QUOTE_START -->
-> *"Some days you ship features; other days you survive bugs—both count."*
+> *"Strong fundamentals turn intimidating problems into small, solvable steps."*
 <!-- QUOTE_END -->
 
 </div>
