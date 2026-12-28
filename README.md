@@ -13,7 +13,7 @@
 <img src="https://img.shields.io/badge/STATUS-Active_Builder-0D1117?style=for-the-badge&labelColor=10B981&color=161B22" />
 
 <!-- QUOTE_START -->
-> *"Strong fundamentals turn intimidating problems into small, solvable steps."*
+> *"Your future self will thank you for writing readable code and leaving good notes today."*
 <!-- QUOTE_END -->
 
 </div>
