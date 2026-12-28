@@ -68,6 +68,7 @@
 
 <div align="center">
 
+<img height="165em" src="https://github-stats-extended.vercel.app/api?username=Sambit25bce11252&show_icons=true&theme=tokyonight&hide_border=true"  />
 <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=Sambit25bce11252&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
@@ -82,7 +83,7 @@
 
 ### 💡 Daily Tech Quote
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Daily Quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily Quote" />
 </div>
 
 ---
