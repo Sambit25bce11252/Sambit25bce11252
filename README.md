@@ -13,7 +13,7 @@
 <img src="https://img.shields.io/badge/STATUS-Active_Builder-0D1117?style=for-the-badge&labelColor=10B981&color=161B22" />
 
 <!-- QUOTE_START -->
-> *"Your future self will thank you for writing readable code and leaving good notes today."*
+> *"Not every day is a breakthrough, and that is okay—momentum lives in the ordinary days."*
 <!-- QUOTE_END -->
 
 </div>
