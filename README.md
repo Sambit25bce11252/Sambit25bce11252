@@ -13,7 +13,7 @@
 <img src="https://img.shields.io/badge/STATUS-Active_Builder-0D1117?style=for-the-badge&labelColor=10B981&color=161B22" />
 
 <!-- QUOTE_START -->
-> *"Not every day is a breakthrough, and that is okay—momentum lives in the ordinary days."*
+> *"From blank terminal to working prototype: trust the process one function at a time."*
 <!-- QUOTE_END -->
 
 </div>
